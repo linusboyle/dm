@@ -399,7 +399,7 @@ There are dozens of inns for wealthy pilgrims and traders, but the Sober Monk is
 - **Intelligence:** Dumb as a sack of rocks, but seems to be intelligent enough at first glance.
 - **Stats:** As a Servant.
 
-Thormund works for the chandler's guild, and brings candles daily to the Castle of St. Logan, though he's never been beyond the side gate (Room 9). He visits Alice every night by climbing up a ladder to the storeroom window at the Sober Monk.
+Thormund works for the chandler's guild, and brings candles daily to the Castle of St. Logan, though he's never been beyond the side gate (Room [[#9. The Side Gatehouse|9]]). He visits Alice every night by climbing up a ladder to the storeroom window at the Sober Monk.
 
 He will grovel and panic if caught, offer to help the PCs if interrogated, lie about his experience, and fail at any task assigned to him. He is laughably easy to seduce, bribe, and intimidate. He is also Cardinal Delver's illegitimate son, and resembles Cardinal Delver so closely that the two could be exchanged without anyone noticing. Thormund doesn't know who his father is. The Cardinal would be shamed and disgraced if the Archpriest, the other Cardinals, or the public learned about Thormund.
 
@@ -454,7 +454,7 @@ Try to avoid rolling over and over on this table (see [[#Market Squares|Market S
 | 2   | Gertrude, flower-seller, saucy   | The Church owes [[#Merchant: Bertrand the Grocer\|Bertrand the Grocer]] a great deal of money, and he will seek payment.        |
 | 3   | Robert, carpenter, dull          | The Archpriest is expected to attend services at the [[#The White Cathedral\|White Cathedral]], but he never does.   |
 | 4   | Thormund, sellsword, tired       | There are only three Cardinals the Archpriest loves: [[#Cardinal Delver\|Delver]], [[#Cardinal Gomstead\|Gomstead]], and [[#Cardinal Zorn\|Zorn]].           |
-| 5   | Oswald, farmer, tipsy            | There's a room in the castle where the Archpriest keeps all his gifts from Foreign Parts (Room 7).  |
+| 5   | Oswald, farmer, tipsy            | There's a room in the castle where the Archpriest keeps all his gifts from Foreign Parts (Room [[#7. Donative Hall\|7]]).  |
 | 6   | John, thug, sly                  | [[#Servant: Hubert the Butler\|Hubert]], the butler of the Archpriest, is an old soldier who thinks he rules the Church.    |
 | 7   | Martin, swineherd, jolly         | I've heard the Castle is full of books, but what good are books to anyone?                          |
 | 8   | Lola, mother, distracted         | There are always people coming and going from the Castle at strange hours.                          |
@@ -472,9 +472,9 @@ Try to avoid rolling over and over on this table (see [[#Market Squares|Market S
 | 20  | Joan, midwife, weary             | The [[#The Covered Bridge\|Covered Bridge]] has hollow supports. My uncle's wife's cousin saw inside it once.       |
 | 21  | Walter, astrologer, insane       | The Archpriest is fated to die before he leaves this city.                                          |
 | 22  | Nicholas, belt-maker, irreverent | They say [[#Cardinal Delver\|Cardinal Delver]] suffers from terrible, guilty nightmares.                          |
-| 23  | Hugh, baker, ambitious           | The kitchens of the Castle of St. Logan are full of mad cooks and drunken priests (Room 10).        |
+| 23  | Hugh, baker, ambitious           | The kitchens of the Castle of St. Logan are full of mad cooks and drunken priests (Room [[#10. The Kitchens\|10]]).        |
 | 24  | Cecily, deacon, ignorant         | [[#Father Lupin\|Father Lupin]], at the Castle, is a very pious and learned man.                              |
-| 25  | Peter, copyist, knowledgeable    | The library in the Castle of St. Logan is worth a fortune (Room 28).                                |
+| 25  | Peter, copyist, knowledgeable    | The library in the Castle of St. Logan is worth a fortune (Room [[#28. The Library\|28]]).                                |
 | 26  | Gregory, brewer, lecherous       | There are smugglers in the river, I hear. For a price they can get you anything.                    |
 | 27  | Ralph, farrier, twitchy          | One of the Gate Guards, [[#Gate Guard: Henry of Bonk\|Henry of Bonk]], will do anything for money.                         |
 | 28  | Simon, barber, rude              | I once saw a [[#The Black Endoguard\|Black Endoguard]] crush a man's head with one hand! One hand, I say!            |
@@ -491,7 +491,7 @@ Try to avoid rolling over and over on this table (see [[#Market Squares|Market S
 | 39  | Eli, porter, truculent           | The Black Endoguard sometimes patrol the river at night.                                            |
 | 40  | Giles, poet, tasteless           | Stay away from the laundry at the Castle of St. Logan. Whoever runs it is a tyrant.                 |
 | 41  | Stephen, sailor, aggressive      | I have sometimes seen [[#Servant: Gertrude the Laundress\|Gertrude]], Laundress of the Castle, wandering the streets at night.   |
-| 42  | Agatha, urchin, sly              | The Archpriest has a private garden on the roof of the Castle (Room 50).                            |
+| 42  | Agatha, urchin, sly              | The Archpriest has a private garden on the roof of the Castle (Room [[#50. The Courtyard\|50]]).                            |
 | 43  | Ann, seamstress, wise            | Sure as sure can be, if there's a plot in Thule, there's a Cardinal behind it.                      |
 | 44  | David, painter, distracted       | The outside might be rough, but inside, the Castle of St. Logan is a true paradise on earth.        |
 | 45  | Letitia, mistress, superior      | If anyone harms a hair on the Archpriest's head, there is sure to be a riot.                        |
@@ -660,65 +660,65 @@ All major NPCs are listed. Consult the timetable if the PCs are following someon
 
 | Time | Delver                          | Gomstead                        | Zorn                            | The Archpriest                              |
 | ---- | ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------------------- |
-| 600  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)     | Sleeping in apartment. (A3)     | Sleeping. (48)                              |
-| 700  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)     | Sleeping in apartment. (A3)     | Sleeping. (48)                              |
-| 800  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)     | Sleeping in apartment. (A3)     | Sleeping. (48)                              |
-| 900  | Morning routine. (A1)           | Morning routine. (A2)           | Morning routine. (A3)           | Sleeping. (48)                              |
-| 1000 | Walking to Castle.              | Walking to Castle.              | Walking to castle.              | Prayers. (43)                               |
-| 1100 | Prayers. (39)                   | Prayers. (39)                   | Prayers. (39)                   | Prayers. (43)                               |
-| 1200 | Lunch with Father Lupin. (30)   | Lunch with the Archpriest. (47) | Lunch alone. (15)               | Lunch with Cardinal Gomstead. (47)          |
-| 1300 |                                 | Meeting with Hubert the Butler. (25) | Discussions and letters. (29) | Confession with Father Osmund. (47)      |
-| 1400 | Discussions and letters. (29)   | Drinking with Father Boswick. (36) | Afternoon nap. (29)          | Letters. (47)                               |
-| 1500 | Discussions and letters. (29)   | Drinking with Father Boswick. (36) | Afternoon nap. (29)          | Letters. (47)                               |
-| 1600 | Discussions and letters. (29)   |                                 | Afternoon nap. (29)             | Letters. (47)                               |
-| 1700 | Discussions and letters. (29)   | Discussions and letters. (29)   | Discussions and letters. (29)   | Watching the city. (45)                     |
-| 1800 | Visit with Archpriest. (45)     | Walking to apartment.           | Visit with Archpriest. (45)     | Visit with Cardinals Delver and Zorn. (43)  |
-| 1900 | Walking to apartment.           | Dinner in apartment. (A2)       | Walking to apartment.           | Dinner with Father Osmund. (45)             |
-| 2000 | Dinner in apartment. (A1)       | Dinner in apartment. (A2)       | Walking to apartment.           |                                             |
-| 2100 | Reading by candlelight. (A1)    | Meeting with Ruth the Cleaner. (A2) | Reading by candlelight. (A3) | Meeting with Father Boswick. (47)           |
-| 2200 | Reading by candlelight. (A1)    | Meeting with Ruth the Cleaner. (A2) | Reading by candlelight. (A3) | Prayers. (43)                              |
-| 2300 | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)     | Sleeping in apartment. (A3)     | Prayers. (43)                               |
-| 2400 | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)     | Sleeping in apartment. (A3)     | Visit with Gertrude the Laundress. (43)     |
+| 600  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])     | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 700  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])     | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 800  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])     | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 900  | Morning routine. ([[#A1. Cardinal Delver\|A1]])           | Morning routine. ([[#A2. Cardinal Gomstead\|A2]])           | Morning routine. ([[#A3. Cardinal Zorn\|A3]])           | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 1000 | Walking to Castle.              | Walking to Castle.              | Walking to castle.              | Prayers. ([[#43. The Archpriest's Chapel\|43]])                               |
+| 1100 | Prayers. ([[#39. Private Chapel\|39]])                   | Prayers. ([[#39. Private Chapel\|39]])                   | Prayers. ([[#39. Private Chapel\|39]])                   | Prayers. ([[#43. The Archpriest's Chapel\|43]])                               |
+| 1200 | Lunch with Father Lupin. ([[#30. Formal Dining Hall\|30]])   | Lunch with the Archpriest. ([[#47. The Archpriest's Study\|47]]) | Lunch alone. ([[#15. Main Dining Hall\|15]])               | Lunch with Cardinal Gomstead. ([[#47. The Archpriest's Study\|47]])          |
+| 1300 |                                 | Meeting with Hubert the Butler. ([[#25. East Lookout\|25]]) | Discussions and letters. ([[#29. The Grand Writing Room\|29]]) | Confession with Father Osmund. ([[#47. The Archpriest's Study\|47]])      |
+| 1400 | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Drinking with Father Boswick. ([[#36. Room of Father Boswick\|36]]) | Afternoon nap. ([[#29. The Grand Writing Room\|29]])          | Letters. ([[#47. The Archpriest's Study\|47]])                               |
+| 1500 | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Drinking with Father Boswick. ([[#36. Room of Father Boswick\|36]]) | Afternoon nap. ([[#29. The Grand Writing Room\|29]])          | Letters. ([[#47. The Archpriest's Study\|47]])                               |
+| 1600 | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   |                                 | Afternoon nap. ([[#29. The Grand Writing Room\|29]])             | Letters. ([[#47. The Archpriest's Study\|47]])                               |
+| 1700 | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Watching the city. ([[#45. The Gallery of Reflection\|45]])                     |
+| 1800 | Visit with Archpriest. ([[#45. The Gallery of Reflection\|45]])     | Walking to apartment.           | Visit with Archpriest. ([[#45. The Gallery of Reflection\|45]])     | Visit with Cardinals Delver and Zorn. ([[#43. The Archpriest's Chapel\|43]])  |
+| 1900 | Walking to apartment.           | Dinner in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Walking to apartment.           | Dinner with Father Osmund. ([[#45. The Gallery of Reflection\|45]])             |
+| 2000 | Dinner in apartment. ([[#A1. Cardinal Delver\|A1]])       | Dinner in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Walking to apartment.           |                                             |
+| 2100 | Reading by candlelight. ([[#A1. Cardinal Delver\|A1]])    | Meeting with Ruth the Cleaner. ([[#A2. Cardinal Gomstead\|A2]]) | Reading by candlelight. ([[#A3. Cardinal Zorn\|A3]]) | Meeting with Father Boswick. ([[#47. The Archpriest's Study\|47]])           |
+| 2200 | Reading by candlelight. ([[#A1. Cardinal Delver\|A1]])    | Meeting with Ruth the Cleaner. ([[#A2. Cardinal Gomstead\|A2]]) | Reading by candlelight. ([[#A3. Cardinal Zorn\|A3]]) | Prayers. ([[#43. The Archpriest's Chapel\|43]])                              |
+| 2300 | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])     | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Prayers. ([[#43. The Archpriest's Chapel\|43]])                               |
+| 2400 | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])     | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Visit with Gertrude the Laundress. ([[#43. The Archpriest's Chapel\|43]])     |
 
 **Day 2**
 
 | Time | Delver                          | Gomstead                          | Zorn                            | The Archpriest                              |
 | ---- | ------------------------------- | --------------------------------- | ------------------------------- | ------------------------------------------- |
-| 100  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)       | Sleeping in apartment. (A3)     | Walking in garden. (50)                     |
-| 200  | Prayers in apartment. (A1)      | Sleeping in apartment. (A2)       | Sleeping in apartment. (A3)     |                                             |
-| 300  | Sleeping in apartment. (A1)     | Meeting with Father Osmund. (A2)  | Sleeping in apartment. (A3)     | Sleeping. (48)                              |
-| 400  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)       | Sleeping in apartment. (A3)     |                                             |
-| 500  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)       | Sleeping in apartment. (A3)     | Prayers. (43)                               |
-| 600  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)       | Sleeping in apartment. (A3)     |                                             |
-| 700  | Sleeping in apartment. (A1)     | Morning routine. (A2)             | Sleeping in apartment. (A3)     |                                             |
-| 800  | Sleeping in apartment. (A1)     | Walking to Castle.                | Morning routine. (A3)           | Sleeping. (48)                              |
-| 900  | Morning routine. (A1)           | Meeting with Father Boswick. (18) | Reading in apartment. (A3)      | Sleeping. (48)                              |
-| 1000 | Walking to Castle.              | Meeting with the Archpriest. (45) | Walking to castle.              | Meeting with Cardinal Gomstead. (45)        |
-| 1100 | Prayers. (39)                   | Prayers. (39)                     | Prayers. (39)                   | Prayers. (43)                               |
-| 1200 | Lunch with Archpriest. (47)     | Lunch with Archpriest. (47)       | Lunch with Archpriest. (47)     | Lunch with Cardinals. (47)                  |
-| 1300 | Lunch with Archpriest. (47)     | Lunch with Archpriest. (47)       | Lunch with Archpriest. (47)     | Lunch with Cardinals. (47)                  |
-| 1400 | Covered path to White Cathedral. (23) | Covered path to White Cathedral. (23) | Covered path to White Cathedral. (23) | Letters. (47)                    |
-| 1500 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1)  | Service in White Cathedral. (W1) | Letters. (47)                              |
-| 1600 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1)  | Service in White Cathedral. (W1) | Letters. (47)                              |
-| 1700 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1)  | Service in White Cathedral. (W1) | Watching the city. (45)                     |
-| 1800 | Covered path to Castle. (23)    | Covered path to Castle. (23)      | Covered path to Castle. (23)    | Watching the city. (45)                     |
-| 1900 | Meeting with Hubert the Butler. (26) | Discussions and letters. (29) | Discussions and letters. (29)   | Dinner with Father Osmund. (45)             |
-| 2000 | Meeting with the Archpriest. (43) | Discussions and letters. (29)   | Discussions and letters. (29)   | Meeting with Cardinal Delver, Father Lupin. (43) |
-| 2100 | Walking to apartment.           | Walking to apartment.             | Walking to apartment.           | Prayers. (43)                               |
-| 2200 | Dinner in apartment. (A1)       | Dinner in apartment. (A2)         | Dinner in apartment. (A3)       | Sleeping. (48)                              |
-| 2300 | Reading by candlelight. (A1)    | Reading by candlelight. (A2)      | Reading by candlelight. (A3)    | Walking in garden. (50)                     |
-| 2400 | Reading by candlelight. (A1)    | Reading by candlelight. (A2)      | Reading by candlelight. (A3)    | Walking in garden. (50)                     |
+| 100  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Walking in garden. ([[#50. The Courtyard\|50]])                     |
+| 200  | Prayers in apartment. ([[#A1. Cardinal Delver\|A1]])      | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     |                                             |
+| 300  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Meeting with Father Osmund. ([[#A2. Cardinal Gomstead\|A2]])  | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 400  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     |                                             |
+| 500  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Prayers. ([[#43. The Archpriest's Chapel\|43]])                               |
+| 600  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])       | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     |                                             |
+| 700  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Morning routine. ([[#A2. Cardinal Gomstead\|A2]])             | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     |                                             |
+| 800  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Walking to Castle.                | Morning routine. ([[#A3. Cardinal Zorn\|A3]])           | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 900  | Morning routine. ([[#A1. Cardinal Delver\|A1]])           | Meeting with Father Boswick. ([[#18. The Gallery of Saints\|18]]) | Reading in apartment. ([[#A3. Cardinal Zorn\|A3]])      | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 1000 | Walking to Castle.              | Meeting with the Archpriest. ([[#45. The Gallery of Reflection\|45]]) | Walking to castle.              | Meeting with Cardinal Gomstead. ([[#45. The Gallery of Reflection\|45]])        |
+| 1100 | Prayers. ([[#39. Private Chapel\|39]])                   | Prayers. ([[#39. Private Chapel\|39]])                     | Prayers. ([[#39. Private Chapel\|39]])                   | Prayers. ([[#43. The Archpriest's Chapel\|43]])                               |
+| 1200 | Lunch with Archpriest. ([[#47. The Archpriest's Study\|47]])     | Lunch with Archpriest. ([[#47. The Archpriest's Study\|47]])       | Lunch with Archpriest. ([[#47. The Archpriest's Study\|47]])     | Lunch with Cardinals. ([[#47. The Archpriest's Study\|47]])                  |
+| 1300 | Lunch with Archpriest. ([[#47. The Archpriest's Study\|47]])     | Lunch with Archpriest. ([[#47. The Archpriest's Study\|47]])       | Lunch with Archpriest. ([[#47. The Archpriest's Study\|47]])     | Lunch with Cardinals. ([[#47. The Archpriest's Study\|47]])                  |
+| 1400 | Covered path to White Cathedral. ([[#23. The Covered Bridge\|23]]) | Covered path to White Cathedral. ([[#23. The Covered Bridge\|23]]) | Covered path to White Cathedral. ([[#23. The Covered Bridge\|23]]) | Letters. ([[#47. The Archpriest's Study\|47]])                    |
+| 1500 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1)  | Service in White Cathedral. (W1) | Letters. ([[#47. The Archpriest's Study\|47]])                              |
+| 1600 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1)  | Service in White Cathedral. (W1) | Letters. ([[#47. The Archpriest's Study\|47]])                              |
+| 1700 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1)  | Service in White Cathedral. (W1) | Watching the city. ([[#45. The Gallery of Reflection\|45]])                     |
+| 1800 | Covered path to Castle. ([[#23. The Covered Bridge\|23]])    | Covered path to Castle. ([[#23. The Covered Bridge\|23]])      | Covered path to Castle. ([[#23. The Covered Bridge\|23]])    | Watching the city. ([[#45. The Gallery of Reflection\|45]])                     |
+| 1900 | Meeting with Hubert the Butler. ([[#26. The Victory Garden\|26]]) | Discussions and letters. ([[#29. The Grand Writing Room\|29]]) | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Dinner with Father Osmund. ([[#45. The Gallery of Reflection\|45]])             |
+| 2000 | Meeting with the Archpriest. ([[#43. The Archpriest's Chapel\|43]]) | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Meeting with Cardinal Delver, Father Lupin. ([[#43. The Archpriest's Chapel\|43]]) |
+| 2100 | Walking to apartment.           | Walking to apartment.             | Walking to apartment.           | Prayers. ([[#43. The Archpriest's Chapel\|43]])                               |
+| 2200 | Dinner in apartment. ([[#A1. Cardinal Delver\|A1]])       | Dinner in apartment. ([[#A2. Cardinal Gomstead\|A2]])         | Dinner in apartment. ([[#A3. Cardinal Zorn\|A3]])       | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                              |
+| 2300 | Reading by candlelight. ([[#A1. Cardinal Delver\|A1]])    | Reading by candlelight. ([[#A2. Cardinal Gomstead\|A2]])      | Reading by candlelight. ([[#A3. Cardinal Zorn\|A3]])    | Walking in garden. ([[#50. The Courtyard\|50]])                     |
+| 2400 | Reading by candlelight. ([[#A1. Cardinal Delver\|A1]])    | Reading by candlelight. ([[#A2. Cardinal Gomstead\|A2]])      | Reading by candlelight. ([[#A3. Cardinal Zorn\|A3]])    | Walking in garden. ([[#50. The Courtyard\|50]])                     |
 
 **Day 3**
 
 | Time | Delver                          | Gomstead                            | Zorn                            | The Archpriest                            |
 | ---- | ------------------------------- | ----------------------------------- | ------------------------------- | ----------------------------------------- |
-| 100  | Sleeping in apartment. (A1)     | Sleeping in apartment. (A2)         | Sleeping in apartment. (A3)     | Sleeping. (48)                            |
-| 200  | Sleeping in apartment. (A1)     | Walking to Castle.                  | Sleeping in apartment. (A3)     |                                           |
-| 300  | Sleeping in apartment. (A1)     | Meeting with Hubert the Butler. (32) | Sleeping in apartment. (A3)    | Confession with Father Osmund. (47)       |
-| 400  | Walking to Castle.              | Meeting with the Black Endoguard. (16) | Walking to castle.           | Prayers. (43)                             |
-| 500  | Meeting with the Archpriest. (49) | Meeting with the Archpriest. (49) | Discussions and letters. (29)   | Meeting with Cardinals Delver, Gomstead. (49) |
-| 600  |                                 | Watching Archpriest depart. (49)    |                                 | Departing. (4, 5, 6 and out! End of module) |
+| 100  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Sleeping in apartment. ([[#A2. Cardinal Gomstead\|A2]])         | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     | Sleeping. ([[#48. The Archpriest's Bedchamber\|48]])                            |
+| 200  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Walking to Castle.                  | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])     |                                           |
+| 300  | Sleeping in apartment. ([[#A1. Cardinal Delver\|A1]])     | Meeting with Hubert the Butler. ([[#32. The Shrine of St. Logan\|32]]) | Sleeping in apartment. ([[#A3. Cardinal Zorn\|A3]])    | Confession with Father Osmund. ([[#47. The Archpriest's Study\|47]])       |
+| 400  | Walking to Castle.              | Meeting with the Black Endoguard. ([[#16. Guard Barracks\|16]]) | Walking to castle.           | Prayers. ([[#43. The Archpriest's Chapel\|43]])                             |
+| 500  | Meeting with the Archpriest. ([[#49. The Archpriest's Lookout\|49]]) | Meeting with the Archpriest. ([[#49. The Archpriest's Lookout\|49]]) | Discussions and letters. ([[#29. The Grand Writing Room\|29]])   | Meeting with Cardinals Delver, Gomstead. ([[#49. The Archpriest's Lookout\|49]]) |
+| 600  |                                 | Watching Archpriest depart. ([[#49. The Archpriest's Lookout\|49]])    |                                 | Departing. ([[#4. First Landing\|4]], [[#5. Second Landing\|5]], [[#6. Third Landing\|6]], and out! End of module) |
 
 #### The Priests and the Servants
 
@@ -726,65 +726,65 @@ All major NPCs are listed. Consult the timetable if the PCs are following someon
 
 | Time | Lupin                          | Osmund                       | Boswick                             | John                        | Gertrude                 | Hubert                                    | Ruth                            |
 | ---- | ------------------------------ | ---------------------------- | ----------------------------------- | --------------------------- | ------------------------ | ----------------------------------------- | ------------------------------- |
-| 600  | Reception. (3)                 | Reading. (28)                | Sleeping in room. (36)              | In kitchen, abusing staff. (10) | Sleeping. (12)           | Letters and accounts. (36)                | Sleeping. (12)                  |
-| 700  | Reception. (3)                 | Reading. (28)                | Sleeping in room. (36)              | In kitchen, abusing staff. (10) | Sleeping. (12)           | Watching the crowd. (4)                   | Cleaning. (34)                  |
-| 800  | Reception. (3)                 | Reading. (28)                | Sleeping in room. (36)              | In kitchen, abusing staff. (10) | Sleeping. (12)       | Inspecting the Archpriest's apartments. (46) | Cleaning. (35)               |
-| 900  | Reception. (3)                 | Reading. (28)                | Sleeping in room. (36)              | In kitchen, abusing staff. (10) | Sleeping. (12)       | Inspecting the Archpriest's apartments. (46) | Cleaning. (36)               |
-| 1000 | Reception. (3)                 | Reading. (28)                | Sleeping in room. (36)              | In kitchen, abusing staff. (10) | Sleeping. (12)       | Inspecting the Archpriest's apartments. (46) | Cleaning. (37)               |
-| 1100 | Prayers. (20)                  | Prayers. (39)                | Prayers. (20)                       | In kitchen, abusing staff. (10) | Morning walk. (18)       |                                           | Cleaning. (37)                  |
-| 1200 | Lunch with Cardinal Delver. (30) | Lunch alone. (15)          | Raiding pantry. (11)                | Hovering in concern. (46)   | Laundry. (14)            | Reception. (3)                            | Deep cleaning. (13)             |
-| 1300 | Reception. (3)                 | Confession with Archpriest. (47) | Raiding pantry. (11)            | Hovering in concern. (46)   | Laundry. (14)            | Meeting with Cardinal Gomstead. (25)      | Deep cleaning. (13)             |
-| 1400 | Reception. (3)                 | Confession with Archpriest. (47) | Drinking with Cardinal Gomstead. (36) | Hovering in concern. (46) | Laundry. (14)           | Lunch alone. (15)                         | Deep cleaning. (13)             |
-| 1500 | Reception. (3)                 |                              | Drinking with Cardinal Gomstead. (36) | Hovering in concern. (46) | Laundry. (14)          | Inspecting the food. (11)                 | Panicking in a corner. (20)     |
-| 1600 | Reception. (3)                 | Examining relics. (40)       | Arguing with servants. (30)         | In kitchen, abusing staff. (10) | Laundry. (14)        | Watching the city. (41)                   | Prayers. (20)                   |
-| 1700 | Reception. (3)                 | Examining relics. (40)       | Leering at nuns. (6)                | In kitchen, abusing staff. (10) | Laundry. (14)        | Watching the city. (41)                   | Hasty dinner. (10)              |
-| 1800 | Letters. (29)                  | Dinner with Archpriest. (45) | Leering at nuns. (6)                |                             | Dinner with Father Boswick. (12) | Reception. (3)                    | Deep cleaning. (15)             |
-| 1900 | Dinner alone. (15)             | Dinner with Archpriest. (45) | Dinner with Gertrude the Laundress. (12) |                        | Dinner with Father Boswick. (12) | Reception. (3)                    | Deep cleaning. (15)             |
-| 2000 | Reception. (3)                 | Dinner with Archpriest. (45) | Staring at relics. (40)             |                             | Watching the servants. (10) | Dinner alone. (15)                       | Walking to (A2)                 |
-| 2100 | Reception. (3)                 | Prayers. (20)                | Meeting with Archpriest. (47)       | Dinner, where he can see everyone. (12) | Prayers. (20) | Prayers. (20)                          | Walking to (A2)                 |
-| 2200 | Sleeping in room (34)          | Sleeping in room (35)        | Looking for lewd books. (28)        | Pretending to sleep near fire. (12) | Mission in the City. | Inspecting the Archpriest's apartments. (46) | Meeting with Cardinal Gomstead (A2) |
-| 2300 | Sleeping in room (34)          | Sleeping in room (35)        | Sleeping in room (36)               | Letters. (23)               | Mission in the City.     | Interrogating servants. (12)              | Walking to Castle.              |
-| 2400 | Sleeping in room (34)          | Sleeping in room (35)        | Sleeping in room (36)               | Pacing halls. (4)           | Visit with the Archpriest. (43) | Sleeping in room. (37)             | Cleaning. (2)                   |
+| 600  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                | Sleeping in room. ([[#36. Room of Father Boswick\|36]])              | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])           | Letters and accounts. ([[#36. Room of Father Boswick\|36]])                | Sleeping. ([[#12. Servant Quarters\|12]])                  |
+| 700  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                | Sleeping in room. ([[#36. Room of Father Boswick\|36]])              | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])           | Watching the crowd. ([[#4. First Landing\|4]])                   | Cleaning. ([[#34. Room of Father Lupin\|34]])                  |
+| 800  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                | Sleeping in room. ([[#36. Room of Father Boswick\|36]])              | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Inspecting the Archpriest's apartments. ([[#46. The Petitioner's Hall\|46]]) | Cleaning. ([[#35. Room of Father Osmund\|35]])               |
+| 900  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                | Sleeping in room. ([[#36. Room of Father Boswick\|36]])              | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Inspecting the Archpriest's apartments. ([[#46. The Petitioner's Hall\|46]]) | Cleaning. ([[#36. Room of Father Boswick\|36]])               |
+| 1000 | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                | Sleeping in room. ([[#36. Room of Father Boswick\|36]])              | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Inspecting the Archpriest's apartments. ([[#46. The Petitioner's Hall\|46]]) | Cleaning. ([[#37. Room of Hubert the Butler\|37]])               |
+| 1100 | Prayers. ([[#20. The Lower Chapel\|20]])                  | Prayers. ([[#39. Private Chapel\|39]])                | Prayers. ([[#20. The Lower Chapel\|20]])                       | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Morning walk. ([[#18. The Gallery of Saints\|18]])       |                                           | Cleaning. ([[#37. Room of Hubert the Butler\|37]])                  |
+| 1200 | Lunch with Cardinal Delver. ([[#30. Formal Dining Hall\|30]]) | Lunch alone. ([[#15. Main Dining Hall\|15]])          | Raiding pantry. ([[#11. The Pantry\|11]])                | Hovering in concern. ([[#46. The Petitioner's Hall\|46]])   | Laundry. ([[#14. The Laundry\|14]])            | Reception. ([[#3. Reception Room\|3]])                            | Deep cleaning. ([[#13. Serving Stairs\|13]])             |
+| 1300 | Reception. ([[#3. Reception Room\|3]])                 | Confession with Archpriest. ([[#47. The Archpriest's Study\|47]]) | Raiding pantry. ([[#11. The Pantry\|11]])            | Hovering in concern. ([[#46. The Petitioner's Hall\|46]])   | Laundry. ([[#14. The Laundry\|14]])            | Meeting with Cardinal Gomstead. ([[#25. East Lookout\|25]])      | Deep cleaning. ([[#13. Serving Stairs\|13]])             |
+| 1400 | Reception. ([[#3. Reception Room\|3]])                 | Confession with Archpriest. ([[#47. The Archpriest's Study\|47]]) | Drinking with Cardinal Gomstead. ([[#36. Room of Father Boswick\|36]]) | Hovering in concern. ([[#46. The Petitioner's Hall\|46]]) | Laundry. ([[#14. The Laundry\|14]])           | Lunch alone. ([[#15. Main Dining Hall\|15]])                         | Deep cleaning. ([[#13. Serving Stairs\|13]])             |
+| 1500 | Reception. ([[#3. Reception Room\|3]])                 |                              | Drinking with Cardinal Gomstead. ([[#36. Room of Father Boswick\|36]]) | Hovering in concern. ([[#46. The Petitioner's Hall\|46]]) | Laundry. ([[#14. The Laundry\|14]])          | Inspecting the food. ([[#11. The Pantry\|11]])                 | Panicking in a corner. ([[#20. The Lower Chapel\|20]])     |
+| 1600 | Reception. ([[#3. Reception Room\|3]])                 | Examining relics. ([[#40. The Relic Hall\|40]])       | Arguing with servants. ([[#30. Formal Dining Hall\|30]])         | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Laundry. ([[#14. The Laundry\|14]])        | Watching the city. ([[#41. The Old Mausoleum\|41]])                   | Prayers. ([[#20. The Lower Chapel\|20]])                   |
+| 1700 | Reception. ([[#3. Reception Room\|3]])                 | Examining relics. ([[#40. The Relic Hall\|40]])       | Leering at nuns. ([[#6. Third Landing\|6]])                | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Laundry. ([[#14. The Laundry\|14]])        | Watching the city. ([[#41. The Old Mausoleum\|41]])                   | Hasty dinner. ([[#10. The Kitchens\|10]])              |
+| 1800 | Letters. ([[#29. The Grand Writing Room\|29]])                  | Dinner with Archpriest. ([[#45. The Gallery of Reflection\|45]]) | Leering at nuns. ([[#6. Third Landing\|6]])                |                             | Dinner with Father Boswick. ([[#12. Servant Quarters\|12]]) | Reception. ([[#3. Reception Room\|3]])                    | Deep cleaning. ([[#15. Main Dining Hall\|15]])             |
+| 1900 | Dinner alone. ([[#15. Main Dining Hall\|15]])             | Dinner with Archpriest. ([[#45. The Gallery of Reflection\|45]]) | Dinner with Gertrude the Laundress. ([[#12. Servant Quarters\|12]]) |                        | Dinner with Father Boswick. ([[#12. Servant Quarters\|12]]) | Reception. ([[#3. Reception Room\|3]])                    | Deep cleaning. ([[#15. Main Dining Hall\|15]])             |
+| 2000 | Reception. ([[#3. Reception Room\|3]])                 | Dinner with Archpriest. ([[#45. The Gallery of Reflection\|45]]) | Staring at relics. ([[#40. The Relic Hall\|40]])             |                             | Watching the servants. ([[#10. The Kitchens\|10]]) | Dinner alone. ([[#15. Main Dining Hall\|15]])                       | Walking to ([[#A2. Cardinal Gomstead\|A2]])                 |
+| 2100 | Reception. ([[#3. Reception Room\|3]])                 | Prayers. ([[#20. The Lower Chapel\|20]])                | Meeting with Archpriest. ([[#47. The Archpriest's Study\|47]])       | Dinner, where he can see everyone. ([[#12. Servant Quarters\|12]]) | Prayers. ([[#20. The Lower Chapel\|20]]) | Prayers. ([[#20. The Lower Chapel\|20]])                          | Walking to ([[#A2. Cardinal Gomstead\|A2]])                 |
+| 2200 | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Sleeping in room ([[#35. Room of Father Osmund\|35]])        | Looking for lewd books. ([[#28. The Library\|28]])        | Pretending to sleep near fire. ([[#12. Servant Quarters\|12]]) | Mission in the City. | Inspecting the Archpriest's apartments. ([[#46. The Petitioner's Hall\|46]]) | Meeting with Cardinal Gomstead ([[#A2. Cardinal Gomstead\|A2]]) |
+| 2300 | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Sleeping in room ([[#35. Room of Father Osmund\|35]])        | Sleeping in room ([[#36. Room of Father Boswick\|36]])               | Letters. ([[#23. The Covered Bridge\|23]])               | Mission in the City.     | Interrogating servants. ([[#12. Servant Quarters\|12]])              | Walking to Castle.              |
+| 2400 | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Sleeping in room ([[#35. Room of Father Osmund\|35]])        | Sleeping in room ([[#36. Room of Father Boswick\|36]])               | Pacing halls. ([[#4. First Landing\|4]])           | Visit with the Archpriest. ([[#43. The Archpriest's Chapel\|43]]) | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])             | Cleaning. ([[#2. Hall of St. Logan\|2]])                   |
 
 **Day 2**
 
 | Time | Lupin                          | Osmund                          | Boswick                       | John                        | Gertrude                 | Hubert                             | Ruth                            |
 | ---- | ------------------------------ | ------------------------------- | ----------------------------- | --------------------------- | ------------------------ | ---------------------------------- | ------------------------------- |
-| 100  | Prayers. (34)                  | Sleeping in room (35)           | Sleeping in room (36)         | Pacing halls. (17)          | Sleeping. (12)           | Sleeping in room. (37)             | Cleaning. (2)                   |
-| 200  | Sleeping in room (34)          | Sleeping in room (35)           | Sleeping in room (36)         | Pacing halls. (17)          | Sleeping. (12)           | Sleeping in room. (37)             |                                 |
-| 300  | Sleeping in room (34)          | Meeting with Cardinal Gomstead (A1) | Sleeping in room (36)     | Pacing halls. (17)          | Sleeping. (12)           | Sleeping in room. (37)             | Sleeping. (12)                  |
-| 400  | Sleeping in room (34)          |                                 | Sleeping in room (36)         | Pacing halls. (17)          | Prayers. (12)            | Sleeping in room. (37)             | Sleeping. (12)                  |
-| 500  | Sleeping in room (34)          |                                 | Sleeping in room (36)         | Pacing halls. (17)          | Prayers. (12)            | Sleeping in room. (37)             | Sleeping. (12)                  |
-| 600  |                                | Reading. (28)                   | Wandering around, hung over. (26) | In kitchen, abusing staff. (10) | Sleeping. (12)       | Letters and accounts. (36)         | Cleaning. (2)                   |
-| 700  | Reception. (3)                 | Reading. (28)                   | Wandering around, hung over. (38) | In kitchen, abusing staff. (10) | Sleeping. (12)       | Pacing. (31)                       | Cleaning. (2)                   |
-| 800  | Reception. (3)                 | Reading. (28)                   | Leering at nuns. (6)          | In kitchen, abusing staff. (10) | Sleeping. (12)       | Meeting with Ruth the Cleaner. (32) | Meeting with Hubert the Butler. (32) |
-| 900  | Reception. (3)                 | Reading. (28)                   | Meeting with Cardinal Gomstead. (45) | In kitchen, abusing staff. (10) | Sleeping. (12)         | Meeting with Ruth the Cleaner. (32) | Meeting with Hubert the Butler. (32) |
-| 1000 | Reception. (3)                 | Reading. (28)                   | Afternoon nap. (25)           | In kitchen, abusing staff. (10) | Sleeping. (12)       | Watching the city. (41)            | Cleaning. (34)                  |
-| 1100 | Lunch alone. (15)              | Prayers. (39)                   | Afternoon nap. (25)           | In kitchen, abusing staff. (10) | Morning walk. (18)   |                                    | Cleaning. (35)                  |
-| 1200 | Reception. (3)                 | Lunch alone. (15)               | Raiding pantry. (11)          | Hovering in concern. (46)   | Laundry. (14)            | Checking the locks. (27)           | Cleaning. (36)                  |
-| 1300 | Reception. (3)                 | Watching the crowd. (4)         | Watching the crowd. (4)       | Hovering in concern. (46)   | Laundry. (14)            | Lunch alone. (15)                  | Cleaning. (37)                  |
-| 1400 | Covered path to White Cathedral. (23) | Covered path to White Cathedral. (23) | Covered path to White Cathedral. (23) | Pacing halls. (38) | Laundry. (14)   | Reception. (3)                     | Cleaning. (41)                  |
-| 1500 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Pacing halls. (38)      | Laundry. (14)            | Reception. (3)                     | Panicking in a corner. (20)     |
-| 1600 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Pacing halls. (38)    |                          |                                    | Prayers. (20)                   |
-| 1700 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Pacing halls. (38)   |                          |                                    | Hasty dinner. (10)              |
-| 1800 | Covered path to Castle. (23)   | Covered path to Castle. (23)    | Covered path to Castle. (23)  | Pacing halls. (38)          |                          |                                    |                                 |
-| 1900 | Letters. (29)                  | Dinner with Archpriest. (45)    | Dinner alone. (30)            | In kitchen, abusing staff. (10) | Quick meal. (12)     | Meeting with Cardinal Delver. (26) | Cleaning. (24)                  |
-| 2000 | Meeting with the Archpriest. (43) | Meeting with Ruth the Cleaner. (32) | Dinner alone. (30)       | In kitchen, abusing staff. (10) | Watching the servants. (10) | Dinner alone. (15)            | Meeting with Father Osmund. (32) |
-| 2100 | Dinner alone. (15)             | Prayers. (20)                   | Looking for lewd books. (28)  | Pacing halls. (19)          | Prayers. (20)            | Prayers. (20)                      | Walking to market.              |
-| 2200 | Prayers. (39)                  | Sleeping in room (35)           | Sleeping in room (36)         | Pacing halls. (19)          | Mission in the City.     | Roaming the halls. (26)            | Meeting with Madame Livia.      |
-| 2300 | Sleeping in room (34)          | Sleeping in room (35)           | Sleeping in room (36)         | Meeting with Father Boswick. (10) | Mission in the City. | Roaming the halls. (24)        | Walking back to Castle.         |
-| 2400 | Sleeping in room (34)          | Sleeping in room (35)           | Meeting with John the Cook. (10) | Meeting with Father Boswick. (10) | Mission in the City. | Sleeping in room. (37)      | Walking back to Castle.         |
+| 100  | Prayers. ([[#34. Room of Father Lupin\|34]])                  | Sleeping in room ([[#35. Room of Father Osmund\|35]])           | Sleeping in room ([[#36. Room of Father Boswick\|36]])         | Pacing halls. ([[#17. Guard Dining Hall\|17]])          | Sleeping. ([[#12. Servant Quarters\|12]])           | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])             | Cleaning. ([[#2. Hall of St. Logan\|2]])                   |
+| 200  | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Sleeping in room ([[#35. Room of Father Osmund\|35]])           | Sleeping in room ([[#36. Room of Father Boswick\|36]])         | Pacing halls. ([[#17. Guard Dining Hall\|17]])          | Sleeping. ([[#12. Servant Quarters\|12]])           | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])             |                                 |
+| 300  | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Meeting with Cardinal Gomstead ([[#A1. Cardinal Delver\|A1]]) | Sleeping in room ([[#36. Room of Father Boswick\|36]])     | Pacing halls. ([[#17. Guard Dining Hall\|17]])          | Sleeping. ([[#12. Servant Quarters\|12]])           | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])             | Sleeping. ([[#12. Servant Quarters\|12]])                  |
+| 400  | Sleeping in room ([[#34. Room of Father Lupin\|34]])          |                                 | Sleeping in room ([[#36. Room of Father Boswick\|36]])         | Pacing halls. ([[#17. Guard Dining Hall\|17]])          | Prayers. ([[#12. Servant Quarters\|12]])            | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])             | Sleeping. ([[#12. Servant Quarters\|12]])                  |
+| 500  | Sleeping in room ([[#34. Room of Father Lupin\|34]])          |                                 | Sleeping in room ([[#36. Room of Father Boswick\|36]])         | Pacing halls. ([[#17. Guard Dining Hall\|17]])          | Prayers. ([[#12. Servant Quarters\|12]])            | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])             | Sleeping. ([[#12. Servant Quarters\|12]])                  |
+| 600  |                                | Reading. ([[#28. The Library\|28]])                   | Wandering around, hung over. ([[#26. The Victory Garden\|26]]) | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Letters and accounts. ([[#36. Room of Father Boswick\|36]])         | Cleaning. ([[#2. Hall of St. Logan\|2]])                   |
+| 700  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                   | Wandering around, hung over. ([[#38. Serving Stairs\|38]]) | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Pacing. ([[#31. Stairs to the Archpriest's Apartments (Level 3)\|31]])                       | Cleaning. ([[#2. Hall of St. Logan\|2]])                   |
+| 800  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                   | Leering at nuns. ([[#6. Third Landing\|6]])          | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Meeting with Ruth the Cleaner. ([[#32. The Shrine of St. Logan\|32]]) | Meeting with Hubert the Butler. ([[#32. The Shrine of St. Logan\|32]]) |
+| 900  | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                   | Meeting with Cardinal Gomstead. ([[#45. The Gallery of Reflection\|45]]) | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])         | Meeting with Ruth the Cleaner. ([[#32. The Shrine of St. Logan\|32]]) | Meeting with Hubert the Butler. ([[#32. The Shrine of St. Logan\|32]]) |
+| 1000 | Reception. ([[#3. Reception Room\|3]])                 | Reading. ([[#28. The Library\|28]])                   | Afternoon nap. ([[#25. East Lookout\|25]])           | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Sleeping. ([[#12. Servant Quarters\|12]])       | Watching the city. ([[#41. The Old Mausoleum\|41]])            | Cleaning. ([[#34. Room of Father Lupin\|34]])                  |
+| 1100 | Lunch alone. ([[#15. Main Dining Hall\|15]])              | Prayers. ([[#39. Private Chapel\|39]])                   | Afternoon nap. ([[#25. East Lookout\|25]])           | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Morning walk. ([[#18. The Gallery of Saints\|18]])   |                                    | Cleaning. ([[#35. Room of Father Osmund\|35]])                  |
+| 1200 | Reception. ([[#3. Reception Room\|3]])                 | Lunch alone. ([[#15. Main Dining Hall\|15]])               | Raiding pantry. ([[#11. The Pantry\|11]])          | Hovering in concern. ([[#46. The Petitioner's Hall\|46]])   | Laundry. ([[#14. The Laundry\|14]])            | Checking the locks. ([[#27. The Treasury\|27]])           | Cleaning. ([[#36. Room of Father Boswick\|36]])                  |
+| 1300 | Reception. ([[#3. Reception Room\|3]])                 | Watching the crowd. ([[#4. First Landing\|4]])         | Watching the crowd. ([[#4. First Landing\|4]])       | Hovering in concern. ([[#46. The Petitioner's Hall\|46]])   | Laundry. ([[#14. The Laundry\|14]])            | Lunch alone. ([[#15. Main Dining Hall\|15]])                  | Cleaning. ([[#37. Room of Hubert the Butler\|37]])                  |
+| 1400 | Covered path to White Cathedral. ([[#23. The Covered Bridge\|23]]) | Covered path to White Cathedral. ([[#23. The Covered Bridge\|23]]) | Covered path to White Cathedral. ([[#23. The Covered Bridge\|23]]) | Pacing halls. ([[#38. Serving Stairs\|38]]) | Laundry. ([[#14. The Laundry\|14]])   | Reception. ([[#3. Reception Room\|3]])                     | Cleaning. ([[#41. The Old Mausoleum\|41]])                  |
+| 1500 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Pacing halls. ([[#38. Serving Stairs\|38]])      | Laundry. ([[#14. The Laundry\|14]])            | Reception. ([[#3. Reception Room\|3]])                     | Panicking in a corner. ([[#20. The Lower Chapel\|20]])     |
+| 1600 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Pacing halls. ([[#38. Serving Stairs\|38]])    |                          |                                    | Prayers. ([[#20. The Lower Chapel\|20]])                   |
+| 1700 | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Service in White Cathedral. (W1) | Pacing halls. ([[#38. Serving Stairs\|38]])   |                          |                                    | Hasty dinner. ([[#10. The Kitchens\|10]])              |
+| 1800 | Covered path to Castle. ([[#23. The Covered Bridge\|23]])   | Covered path to Castle. ([[#23. The Covered Bridge\|23]])    | Covered path to Castle. ([[#23. The Covered Bridge\|23]])  | Pacing halls. ([[#38. Serving Stairs\|38]])          |                          |                                    |                                 |
+| 1900 | Letters. ([[#29. The Grand Writing Room\|29]])                  | Dinner with Archpriest. ([[#45. The Gallery of Reflection\|45]])    | Dinner alone. ([[#30. Formal Dining Hall\|30]])            | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Quick meal. ([[#12. Servant Quarters\|12]])     | Meeting with Cardinal Delver. ([[#26. The Victory Garden\|26]]) | Cleaning. ([[#24. Upper Promenade\|24]])                  |
+| 2000 | Meeting with the Archpriest. ([[#43. The Archpriest's Chapel\|43]]) | Meeting with Ruth the Cleaner. ([[#32. The Shrine of St. Logan\|32]]) | Dinner alone. ([[#30. Formal Dining Hall\|30]])       | In kitchen, abusing staff. ([[#10. The Kitchens\|10]]) | Watching the servants. ([[#10. The Kitchens\|10]]) | Dinner alone. ([[#15. Main Dining Hall\|15]])            | Meeting with Father Osmund. ([[#32. The Shrine of St. Logan\|32]]) |
+| 2100 | Dinner alone. ([[#15. Main Dining Hall\|15]])             | Prayers. ([[#20. The Lower Chapel\|20]])                   | Looking for lewd books. ([[#28. The Library\|28]])  | Pacing halls. ([[#19. The Grand Staircase\|19]])          | Prayers. ([[#20. The Lower Chapel\|20]])            | Prayers. ([[#20. The Lower Chapel\|20]])                      | Walking to market.              |
+| 2200 | Prayers. ([[#39. Private Chapel\|39]])                  | Sleeping in room ([[#35. Room of Father Osmund\|35]])           | Sleeping in room ([[#36. Room of Father Boswick\|36]])         | Pacing halls. ([[#19. The Grand Staircase\|19]])          | Mission in the City.     | Roaming the halls. ([[#26. The Victory Garden\|26]])            | Meeting with Madame Livia.      |
+| 2300 | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Sleeping in room ([[#35. Room of Father Osmund\|35]])           | Sleeping in room ([[#36. Room of Father Boswick\|36]])         | Meeting with Father Boswick. ([[#10. The Kitchens\|10]]) | Mission in the City. | Roaming the halls. ([[#24. Upper Promenade\|24]])        | Walking back to Castle.         |
+| 2400 | Sleeping in room ([[#34. Room of Father Lupin\|34]])          | Sleeping in room ([[#35. Room of Father Osmund\|35]])           | Meeting with John the Cook. ([[#10. The Kitchens\|10]]) | Meeting with Father Boswick. ([[#10. The Kitchens\|10]]) | Mission in the City. | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])      | Walking back to Castle.         |
 
 **Day 3**
 
 | Time | Lupin                            | Osmund                     | Boswick                      | John                              | Gertrude                  | Hubert                          | Ruth             |
 | ---- | -------------------------------- | -------------------------- | ---------------------------- | --------------------------------- | ------------------------- | ------------------------------- | ---------------- |
-| 100  | Prayers. (34)                    | Sleeping in room (35)      | Sleeping in room (36)        | Pretending to sleep near fire. (12) | Mission in the City.    | Sleeping in room. (37)          | Prayers. (20)    |
-| 200  | Sleeping in room (34)            | Sleeping in room (35)      | Sleeping in room (36)        | Letters. (23)                     | Mission in the City.      | Sleeping in room. (37)          | Sleeping. (12)   |
-| 300  | Reception. (3)                   | Confession with Archpriest. (47) | Sleeping in room (36)  | In kitchen, abusing staff. (10)    |                           | Meeting with Cardinal Gomstead. (32) | Sleeping. (12) |
-| 400  | Meeting with Hubert the Butler. (19) | Reading. (28)          |                              | In kitchen, abusing staff. (10)    |                           | Meeting with Father Lupin. (19) | Sleeping. (12)   |
-| 500  |                                  |                            |                              |                                   | Laundry. (14)             | Pacing. (31)                    | Sleeping. (12)   |
-| 600  | Watching Archpriest depart. (6)  | Departing with Archpriest. | Watching Archpriest depart. (41) | Has a nervous breakdown, collapses. (12) | Watching the Archpriest depart. (41) |                      |                  |
+| 100  | Prayers. ([[#34. Room of Father Lupin\|34]])                    | Sleeping in room ([[#35. Room of Father Osmund\|35]])      | Sleeping in room ([[#36. Room of Father Boswick\|36]])        | Pretending to sleep near fire. ([[#12. Servant Quarters\|12]]) | Mission in the City.    | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])          | Prayers. ([[#20. The Lower Chapel\|20]])    |
+| 200  | Sleeping in room ([[#34. Room of Father Lupin\|34]])            | Sleeping in room ([[#35. Room of Father Osmund\|35]])      | Sleeping in room ([[#36. Room of Father Boswick\|36]])        | Letters. ([[#23. The Covered Bridge\|23]])                     | Mission in the City.      | Sleeping in room. ([[#37. Room of Hubert the Butler\|37]])          | Sleeping. ([[#12. Servant Quarters\|12]])   |
+| 300  | Reception. ([[#3. Reception Room\|3]])                   | Confession with Archpriest. ([[#47. The Archpriest's Study\|47]]) | Sleeping in room ([[#36. Room of Father Boswick\|36]])  | In kitchen, abusing staff. ([[#10. The Kitchens\|10]])    |                           | Meeting with Cardinal Gomstead. ([[#32. The Shrine of St. Logan\|32]]) | Sleeping. ([[#12. Servant Quarters\|12]]) |
+| 400  | Meeting with Hubert the Butler. ([[#19. The Grand Staircase\|19]]) | Reading. ([[#28. The Library\|28]])          |                              | In kitchen, abusing staff. ([[#10. The Kitchens\|10]])    |                           | Meeting with Father Lupin. ([[#19. The Grand Staircase\|19]]) | Sleeping. ([[#12. Servant Quarters\|12]])   |
+| 500  |                                  |                            |                              |                                   | Laundry. ([[#14. The Laundry\|14]])             | Pacing. ([[#31. Stairs to the Archpriest's Apartments (Level 3)\|31]])                    | Sleeping. ([[#12. Servant Quarters\|12]])   |
+| 600  | Watching Archpriest depart. ([[#6. Third Landing\|6]])  | Departing with Archpriest. | Watching Archpriest depart. ([[#41. The Old Mausoleum\|41]]) | Has a nervous breakdown, collapses. ([[#12. Servant Quarters\|12]]) | Watching the Archpriest depart. ([[#41. The Old Mausoleum\|41]]) |                      |                  |
 
 ### Alternative Timetable
 
@@ -883,7 +883,7 @@ The PCs can obtain vague and possibly inaccurate maps of these rooms. The GM sho
 
 Each hour a PC spends studying the castle from afar reveals one of the following pieces of information, rolled, or selected based on what the PC chooses to study.
 
-1. There are 3 entrances: the Main Gate (1), the Side Gate (9), and the Covered Bridge (23).
+1. There are 3 entrances: the Main Gate ([[#1. Main Gatehouse|1]]), the Side Gate ([[#9. The Side Gatehouse|9]]), and the Covered Bridge ([[#23. The Covered Bridge|23]]).
 
 2. The walls could be climbed in dry weather. Alternatively, the PC learns a possible climbing route to any one window.
 
@@ -891,7 +891,7 @@ Each hour a PC spends studying the castle from afar reveals one of the following
 
 4. The Gate Guards check every cart, bag, and person entering. No weapons, spellbooks, wands, lanterns, or torches are permitted inside the castle.
 
-5. The Gate Guards are diligent, but terrified of the Black Endoguard. The Guard Barracks (16) house both the Black Endoguard and the Gate Guards.
+5. The Gate Guards are diligent, but terrified of the Black Endoguard. The Guard Barracks ([[#16. Guard Barracks|16]]) house both the Black Endoguard and the Gate Guards.
 
 6. The Gate Guards know most of the usual servants by sight and name.
 
@@ -1060,7 +1060,7 @@ If you want to complicate matters, roll on the Archpriest Vice table below.
 | D6  | Archpriest Vice                                                                                                                 |
 | --- | ------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | Decadence. Larks boiled in honey, pearls dissolved in wine, gold leaf and good living.                                          |
-| 2   | Women. 1d4 concubines in room (48) at all times.                                                                                |
+| 2   | Women. 1d4 concubines in room ([[#48. The Archpriest's Bedchamber\|48]]) at all times.                                                                                |
 | 3   | Vanity. Multiple paintings of self, cannot resist flattery.                                                                     |
 | 4   | Rage. Picks arguments, throws things, lose composure at the slightest sign of defiance.                                         |
 | 5   | Greed. Despite his vast wealth, covets more land, more gold, more power, and more obedience. Always grasping.                   |
@@ -1068,7 +1068,7 @@ If you want to complicate matters, roll on the Archpriest Vice table below.
 
 ### Loot
 
-The Archpriest's rings and tokens of office are worth 300gp. He keeps the key to the treasury (27) on his belt, but will throw them in the river, out a window, or down a privy if he is captured.
+The Archpriest's rings and tokens of office are worth 300gp. He keeps the key to the treasury ([[#27. The Treasury|27]]) on his belt, but will throw them in the river, out a window, or down a privy if he is captured.
 
 ### The Black Endoguard
 
@@ -1262,7 +1262,7 @@ A competent thief, assassin, or diplomat could sell the PCs any of the following
 
 **Requires:** paint, easel, disguises, bribes.
 
-**Plan:** PCs disguise themselves as a famous painter (and retinue), paid to paint the Archpriest as he departs. All they need is a suitable vantage point to get the preliminary sketches. Rooms (29), (41), or (49) might do.
+**Plan:** PCs disguise themselves as a famous painter (and retinue), paid to paint the Archpriest as he departs. All they need is a suitable vantage point to get the preliminary sketches. Rooms ([[#29. The Grand Writing Room|29]]), ([[#41. The Old Mausoleum|41]]), or ([[#49. The Archpriest's Lookout|49]]) might do.
 
 **Flaws:** PCs must flatter and possibly paint. They cannot stay for more than a few hours.
 
@@ -1377,7 +1377,7 @@ Hubert the Butler: D1: 11-12, 18-19.
 
 ### 4. First Landing
 
-Wide but shallow marble stairs with ancient floor tiles. Opulent but very heavy wall hangings. Two large oil lamps on the walls. Locked wooden door to Donative Hall (7).
+Wide but shallow marble stairs with ancient floor tiles. Opulent but very heavy wall hangings. Two large oil lamps on the walls. Locked wooden door to Donative Hall ([[#7. Donative Hall|7]]).
 
 **NPCs:** Father Osmund: D2: 13.
 
@@ -1387,7 +1387,7 @@ Hubert the Butler: D1: 7-9.
 
 ### 5. Second Landing
 
-Wide but shallow marble stairs with ancient floor tiles. More heavy wall hangings. A few icons. Unlocked wooden door to Dining Hall (15).
+Wide but shallow marble stairs with ancient floor tiles. More heavy wall hangings. A few icons. Unlocked wooden door to Dining Hall ([[#15. Main Dining Hall|15]]).
 
 **Loot:** 2 small gold icons (1gp each)
 
@@ -1395,7 +1395,7 @@ Wide but shallow marble stairs with ancient floor tiles. More heavy wall hanging
 
 ### 6. Third Landing
 
-Wide but shallow marble stairs with ancient floor tiles. Grand statues of saints, angels, devils, and pagan figures. A miscellany. Several spaces to hide. Small but very ornate locked iron door leads to Guard Barracks (16).
+Wide but shallow marble stairs with ancient floor tiles. Grand statues of saints, angels, devils, and pagan figures. A miscellany. Several spaces to hide. Small but very ornate locked iron door leads to Guard Barracks ([[#16. Guard Barracks|16]]).
 
 **NPCs:** Father Osmund: D1: 18. D2: 8.
 
@@ -1419,7 +1419,7 @@ Iron gates. No ornaments, no statues. A low, cramped gate. Smells like burnt mea
 
 ### 10. The Kitchens
 
-Steam, fire, burning meat, boiling water. Bowls of eggs, buckets of dough, panic, fear, and stress. Everything is on the edge of disaster. Obvious secret door to Dining Hall (15).
+Steam, fire, burning meat, boiling water. Bowls of eggs, buckets of dough, panic, fear, and stress. Everything is on the edge of disaster. Obvious secret door to Dining Hall ([[#15. Main Dining Hall|15]]).
 
 **NPCs:** Day: 10 Servants. Night: 1d4 Servants.
 
@@ -1443,7 +1443,7 @@ Hubert the Butler: D1: 11.
 
 ### 12. Servant Quarters
 
-Sweat, rags, bickering, straw, fleas, and sleeping servants in heaps. No privacy or sanitation. Everyone is exhausted. Locked iron door behind a stack of rags leads to Guard Dining Hall (17). Only opens at mealtimes.
+Sweat, rags, bickering, straw, fleas, and sleeping servants in heaps. No privacy or sanitation. Everyone is exhausted. Locked iron door behind a stack of rags leads to Guard Dining Hall ([[#17. Guard Dining Hall|17]]). Only opens at mealtimes.
 
 **NPCs:** Day 1d4 Servants. Night: 10 Servants.
 
@@ -1459,9 +1459,9 @@ Ruth the Cleaner: D1: 6-7. D2: 2-7. D3: 2-6.
 
 ### 13. Serving Stairs
 
-Narrow, dark, well worn, almost a ramp. Leads to (38).
+Narrow, dark, well worn, almost a ramp. Leads to ([[#38. Serving Stairs|38]]).
 
-**NPCs:** 1 Gate Guard at the top (38) at all times. Usually quite bored or asleep.
+**NPCs:** 1 Gate Guard at the top ([[#38. Serving Stairs|38]]) at all times. Usually quite bored or asleep.
 
 Ruth the Cleaner: D1: 12-14.
 
@@ -1475,7 +1475,7 @@ Gertrude the Laundress: D1: 12-18. D2: 12-18. D3: 4-6.
 
 ### 15. Main Dining Hall
 
-Wooden tables, pewter dishes, the sound of people talking with their mouths full. A high arched ceiling. Unlocked wooden door to Second Landing (5), secret door behind wall hanging to The Kitchens (10).
+Wooden tables, pewter dishes, the sound of people talking with their mouths full. A high arched ceiling. Unlocked wooden door to Second Landing ([[#5. Second Landing|5]]), secret door behind wall hanging to The Kitchens ([[#10. The Kitchens|10]]).
 
 **NPCs:** Cardinal Zorn: D1: 12.
 
@@ -1489,7 +1489,7 @@ Ruth the Cleaner: D1: 18-20.
 
 ### 16. Guard Barracks
 
-Full of tables, beds, benches, debris, and guards. Laughing, gambling, sleeping. The Black Endoguard stay alert, removing their helmets only to eat. Small but very ornate locked iron door leads to Third Landing (6). Wooden door leads to the Second Arc (22).
+Full of tables, beds, benches, debris, and guards. Laughing, gambling, sleeping. The Black Endoguard stay alert, removing their helmets only to eat. Small but very ornate locked iron door leads to Third Landing ([[#6. Third Landing|6]]). Wooden door leads to the Second Arc ([[#22. The Second Arc|22]]).
 
 **NPCs:** 2d6 Gate Guards, 5 Black Endoguard, at all times.
 
@@ -1497,13 +1497,13 @@ Cardinal Gomstead: D3: 4.
 
 ### 17. Guard Dining Hall
 
-Long wooden tables, grease stains. Locked iron door to Servant Quarters (12). Only opens at mealtimes.
+Long wooden tables, grease stains. Locked iron door to Servant Quarters ([[#12. Servant Quarters|12]]). Only opens at mealtimes.
 
-**NPCs:** Usually deserted, but at mealtimes, the guards will migrate from (15) to (16). A very lazy old dog, at all times.
+**NPCs:** Usually deserted, but at mealtimes, the guards will migrate from ([[#15. Main Dining Hall|15]]) to ([[#16. Guard Barracks|16]]). A very lazy old dog, at all times.
 
 ### 18. The Gallery of Saints
 
-A long hall, slopes slightly upwards. Red marble floors and a high arched ceiling. Statues of saints, past Archpriests, and other worthies on every surface. Lots of places to hide, lots of places to climb. Secret door behind the statue of St. Logan leads to (20) (to allow for hasty escapes).
+A long hall, slopes slightly upwards. Red marble floors and a high arched ceiling. Statues of saints, past Archpriests, and other worthies on every surface. Lots of places to hide, lots of places to climb. Secret door behind the statue of St. Logan leads to ([[#20. The Lower Chapel|20]]) (to allow for hasty escapes).
 
 **NPCs:** John the Cook: D2: 1.
 
@@ -1513,7 +1513,7 @@ Gertrude the Laundress: D1: 11. D2: 11.
 
 ### 19. The Grand Staircase
 
-Very broad, steep stairs leading upwards. Dark stone, pitted and worn. Utterly ancient. Signs of long-forgotten battles. No cover or places to hide. Leads to (24).
+Very broad, steep stairs leading upwards. Dark stone, pitted and worn. Utterly ancient. Signs of long-forgotten battles. No cover or places to hide. Leads to ([[#24. Upper Promenade|24]]).
 
 **NPCs:** John the Cook: D2: 23.
 
@@ -1521,7 +1521,7 @@ Father Lupin, Hubert the Butler: D3: 4.
 
 ### 20. The Lower Chapel
 
-Cramped, full of pillars, pews, and candlesticks. Smells of incense. Secret passage behind a false pillar leads to (18).
+Cramped, full of pillars, pews, and candlesticks. Smells of incense. Secret passage behind a false pillar leads to ([[#18. The Gallery of Saints|18]]).
 
 **Loot:** Altar furnishings (20gp)
 
@@ -1551,7 +1551,7 @@ A long bridge with a tile roof, narrow and fortified, designed to allow the Arch
 
 ### 24. Upper Promenade
 
-A long, bent, and ancient hall, built and rebuilt many times. It curves back to the Grand Writing Room (29). The stonework is loose in many places. Wooden door to the East Lookout (25).
+A long, bent, and ancient hall, built and rebuilt many times. It curves back to the Grand Writing Room ([[#29. The Grand Writing Room|29]]). The stonework is loose in many places. Wooden door to the East Lookout ([[#25. East Lookout|25]]).
 
 **NPCs:** Hubert the Butler: D2: 23.
 
@@ -1559,7 +1559,7 @@ Ruth the Cleaner: D2: 18-19.
 
 ### 25. East Lookout
 
-Large windows provide a clear view of the city. Benches for resting and discussing theological topics. A small shrine, a pitcher of water, some flowers. Wooden door to the Upper Promenade (24).
+Large windows provide a clear view of the city. Benches for resting and discussing theological topics. A small shrine, a pitcher of water, some flowers. Wooden door to the Upper Promenade ([[#24. Upper Promenade|24]]).
 
 **NPCs:** Cardinal Gomstead, Hubert the Butler: D1: 13.
 
@@ -1569,7 +1569,7 @@ Two Gate Guards in an illegal romance: each night, 22-24.
 
 ### 26. The Victory Garden
 
-Decorated with brass plants made from reforged heathen idols. Looks like a garden in sunset. Astonishingly realistic. Locked iron door to the Treasury (27). Secret passage behind a brass tree to (32).
+Decorated with brass plants made from reforged heathen idols. Looks like a garden in sunset. Astonishingly realistic. Locked iron door to the Treasury ([[#27. The Treasury|27]]). Secret passage behind a brass tree to ([[#32. The Shrine of St. Logan|32]]).
 
 **Loot:** 5gp worth of metal plants per PC.
 
@@ -1599,7 +1599,7 @@ Father Boswick: D1: 22. D2: 21.
 
 ### 29. The Grand Writing Room
 
-Large window, view of the city, the river, and the bridge. Desks for writing. Ink and parchment. Often used for formal or informal discussions. Cozy. Two wooden doors to the Library (28), locked at night.
+Large window, view of the city, the river, and the bridge. Desks for writing. Ink and parchment. Often used for formal or informal discussions. Cozy. Two wooden doors to the Library ([[#28. The Library|28]]), locked at night.
 
 **NPCs:** Cardinal Delver: D1: 10-14.
 
@@ -1627,7 +1627,7 @@ Father Boswick: D1: 11. D2: 19-20.
 
 White marble, cool, smooth. Immaculate.
 
-**NPCs:** not visible from the bottom, but there is always a Black Endoguard at the top (42).
+**NPCs:** not visible from the bottom, but there is always a Black Endoguard at the top ([[#42. The Heart of the Church|42]]).
 
 Hubert the Butler: D2: 7-8. D3: 5.
 
@@ -1687,7 +1687,7 @@ Ruth the Cleaner: D1: 11. D2: 13.
 
 ### 38. Serving Stairs
 
-Narrow hall to the Victory Garden (26). Locked iron door to the Treasury (27).
+Narrow hall to the Victory Garden ([[#26. The Victory Garden|26]]). Locked iron door to the Treasury ([[#27. The Treasury|27]]).
 
 **NPCs:** 1 Gate Guard at the top at all times. Usually quite bored or asleep.
 
@@ -1793,7 +1793,7 @@ Father Boswick: D1: 21.
 
 ### 48. The Archpriest's Bedchamber
 
-Enormously plush bed, gold icons, chests full of robes, gold, rare books. Secret passage behind a wall hanging leads to (49).
+Enormously plush bed, gold icons, chests full of robes, gold, rare books. Secret passage behind a wall hanging leads to ([[#49. The Archpriest's Lookout|49]]).
 
 **Loot:** 40 gp per PC per minute spent stuffing pockets, sacks, or wheelbarrows.
 
